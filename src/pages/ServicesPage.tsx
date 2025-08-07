@@ -7,11 +7,8 @@ import {
   Crown, 
   Shield, 
   Car,
-  Plane,
-  Clock,
   Check,
   Star,
-  Users,
   Phone,
   Mail
 } from 'lucide-react';
